@@ -6,7 +6,7 @@ This project explores motor vehicle theft and related offences in New Zealand be
 
 ### 📥 Report Files
 
-The final analytical report is available for download here: [**Motor Vehicle Theft Analysis (HTML)**](https://github.com/BenjaminCCH/R_Project_Motor_Vehicle_Theft_in_New_Zealand/releases/download/v1.0/Motor-Vehicle-Theft-in-New-Zealand.html)
+The final analytical report is available for download here: [**Motor Vehicle Theft Analysis (HTML)**](https://benjamincch.github.io/R_Project_Motor_Vehicle_Theft_in_New_Zealand/Motor-Vehicle-Theft-in-New-Zealand.html)
 The R Markdown script is available in the [**script folder**](./script/Motor%20Vehicle%20Theft%20in%20New%20Zealand.Rmd), together with the monthly datasets in the [**datasets folder**](./datasets/).
 
 ### 🚀 Steps to Run the Project
