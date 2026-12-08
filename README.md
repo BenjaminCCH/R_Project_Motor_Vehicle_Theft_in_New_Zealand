@@ -53,25 +53,25 @@ The dataset contains offender demographic information and police district data f
 
 ## 📈 Analysis Overview
 
-### 🚗 1. Overall Offender Trends
+1. **Overall Offender Trends (2019–2023)**  
+   Examined annual changes in total offender counts to identify overall trends in motor vehicle theft and related offences.
+   ![Figure 1](images/figure_1.png)
 
-Analysed annual changes in total offender counts associated with motor vehicle theft and related offences in New Zealand between 2019 and 2023.
+2. **Offender Distribution by Age Group**  
+   Compared offender counts across age groups to identify the most represented demographic groups.
+   ![Figure 2](images/figure_2.png)
 
-### 👥 2. Offender Distribution by Age Group
+3. **Offender Trends by Age Group**  
+   Analysed annual changes in offender counts across age groups to identify demographic trends over time.
+   ![Figure 3](images/figure_3.png)
 
-Compared total offender counts and percentage distributions across different age groups to identify the demographic groups most commonly associated with these offences.
+4. **Offender Distribution by Police District**  
+   Compared offender counts across police districts to identify areas with the highest concentrations of offenders.
+   ![Figure 4](images/figure_4.png)
 
-### 📉 3. Offender Trends by Age Group
-
-Examined yearly changes in offender counts across different age groups to identify demographic trends and variations over the five-year period.
-
-### 📍 4. Offender Distribution by Police District
-
-Compared total offender counts across New Zealand police districts to identify geographic areas with higher concentrations of offenders.
-
-### 📈 5. Offender Trends by Police District
-
-Investigated yearly changes in offender counts across individual police districts to identify regional patterns and variations over time.
+5. **Offender Trends by Police District**  
+   Examined annual changes in offender counts across police districts to identify regional patterns and variations over time.
+   ![Figure 5](images/figure_5.png)
 
 ## 🎯 Conclusion
 
