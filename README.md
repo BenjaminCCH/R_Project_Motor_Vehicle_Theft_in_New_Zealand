@@ -75,7 +75,7 @@ The dataset contains offender demographic information and police district data f
 
 ## 🎯 Conclusion
 
-The analysis identified the 10–19 age group and Counties Manukau police district as the most represented demographic group and geographic area in motor vehicle theft and related offences between 2019 and 2023.
+The analysis identified the 10–19 age group and Counties Manukau Police District as the most represented demographic group and geographic area, respectively, in motor vehicle theft and related offences between 2019 and 2023.
 
-The findings also revealed a decline in offender counts between 2019 and 2021, followed by a noticeable increase through 2023. These insights highlight demographic and geographic patterns that may support targeted youth prevention programmes, improved policing strategies and community crime prevention initiatives.
+Overall, the findings revealed a decline in offender counts between 2019 and 2021, followed by an increase to a five-year high of 21,365 in 2023. These insights highlight key demographic and geographic patterns that may inform targeted youth prevention programmes, more effective policing strategies and community-based crime prevention initiatives.
 
