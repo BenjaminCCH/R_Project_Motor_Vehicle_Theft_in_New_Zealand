@@ -7,7 +7,7 @@ This project explores motor vehicle theft and related offences in New Zealand be
 ### 📥 Report Files
 
 The final analytical report is available here: [**Motor Vehicle Theft Analysis (HTML)**](./Motor-Vehicle-Theft-in-New-Zealand.html).
-The R Markdown script is available in the [**scripts folder**](./scripts/Motor%20Vehicle%20Theft%20in%20New%20Zealand.Rmd), together with the monthly datasets in the [**datasets folder**](./datasets/).
+The R Markdown script is available in the [**script folder**](./script/Motor%20Vehicle%20Theft%20in%20New%20Zealand.Rmd), together with the monthly datasets in the [**datasets folder**](./datasets/).
 
 ### 🚀 Steps to Run the Project
 
